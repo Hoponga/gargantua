@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gargantua</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; overflow: hidden; }
+    canvas { display: block; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    #info {
+      position: fixed; bottom: 10px; left: 50%;
+      transform: translateX(-50%);
+      color: #666; font: 12px monospace;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="info">drag to orbit · scroll to zoom</div>
+  <script src="main.js"></script>
+</body>
+</html>
